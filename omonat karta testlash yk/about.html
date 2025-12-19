@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biz haqimizda | Omonat Karta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+<nav class="navbar">
+    <div class="nav-content">
+        <div class="nav-left">
+            <!-- Updated logo to new version -->
+            <img src="/images/omonat-karta.png" alt="Omonat Karta Logo" class="nav-logo">
+            <span class="nav-brand">Omonat Karta</span>
+        </div>
+        <div class="nav-right">
+            <a href="dashboard.html" class="nav-link">Asosiy sahifa</a>
+            <a href="about.html" class="nav-link active">Biz haqimizda</a>
+            <span class="user-name" id="userName">Foydalanuvchi</span>
+            <button onclick="logout()" class="btn-logout">Chiqish</button>
+        </div>
+    </div>
+</nav>
+
+<div class="dashboard-container">
+    <div class="about-hero">
+        <h1>Omonat Karta platformasi haqida</h1>
+        <p class="hero-subtitle">O'zbekistondagi eng yaxshi omonat takliflarini bir joyda</p>
+    </div>
+
+    <div class="about-content">
+        <div class="about-section">
+            <div class="about-icon">🎯</div>
+            <h2>Bizning maqsadimiz</h2>
+            <p>Omonat Karta platformasi O'zbekiston fuqarolariga eng qulay va foydali omonat takliflarini topishda yordam berish uchun yaratilgan. Biz barcha yirik banklarning omonat shartlarini bir joyda to'plab, ularni solishtirish va eng yaxshi variantni tanlash imkoniyatini taqdim etamiz.</p>
+            <p>Asosiy maqsadimiz - moliyaviy savodxonlikni oshirish va har bir O'zbekistonlikka o'z mablag'larini samarali boshqarish imkoniyatini berish.</p>
+        </div>
+
+        <div class="about-section">
+            <div class="about-icon">💰</div>
+            <h2>Omonatlar haqida</h2>
+            <p>Omonat - bu sizning pulingizni bankda ma'lum muddat saqlash va buning evaziga foiz olish imkoniyatidir. Omonat ochish orqali siz:</p>
+            <ul class="benefits-list">
+                <li>Pullaringizni xavfsiz saqlaysiz</li>
+                <li>Yillik foiz stavkasi asosida daromad olasiz</li>
+                <li>Kelajak uchun mablag' to'playsiz</li>
+                <li>Inflyatsiyadan himoyalanasiz</li>
+                <li>Moliyaviy barqarorlikka erishasiz</li>
+            </ul>
+        </div>
+
+        <div class="about-section">
+            <div class="about-icon">📊</div>
+            <h2>Omonat turlari</h2>
+            <div class="deposit-types">
+                <div class="deposit-type-card">
+                    <h3>Klassik omonat</h3>
+                    <p>Eng oddiy va mashhur tur. Pul ma'lum muddat uchun bankka qo'yiladi va oxirida yoki har oyda foiz olinadi.</p>
+                </div>
+                <div class="deposit-type-card">
+                    <h3>Moslashuvchan omonat</h3>
+                    <p>Muddat davomida pul qo'shish yoki olish mumkin. Foiz stavkasi biroz pastroq, lekin yanada moslashuvchan.</p>
+                </div>
+                <div class="deposit-type-card">
+                    <h3>Kumulyativ omonat</h3>
+                    <p>Foizlar asosiy summaga qo'shiladi va keyingi foizlar kattaroq summadan hisoblanadi (murakkab foiz).</p>
+                </div>
+                <div class="deposit-type-card">
+                    <h3>Progress omonat</h3>
+                    <p>Vaqt o'tishi bilan foiz stavkasi oshib boradi. Uzoq muddat uchun juda foydali.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section">
+            <div class="about-icon">✨</div>
+            <h2>Platformaning afzalliklari</h2>
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">🔍</div>
+                    <h3>Oson qidiruv</h3>
+                    <p>Barcha banklarning takliflarini bir joyda ko'ring va solishtirang</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">💡</div>
+                    <h3>Batafsil ma'lumot</h3>
+                    <p>Har bir omonat haqida to'liq va tushunarli ma'lumot</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">📈</div>
+                    <h3>Tarixiy tahlil</h3>
+                    <p>Foiz stavkalarining 3 yillik tarixini ko'ring</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🎨</div>
+                    <h3>Qulay interfeys</h3>
+                    <p>Foydalanish uchun oson va zamonaviy dizayn</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🔐</div>
+                    <h3>Xavfsizlik</h3>
+                    <p>Sizning ma'lumotlaringiz ishonchli himoyalangan</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">📱</div>
+                    <h3>Mobil moslik</h3>
+                    <p>Har qanday qurilmada qulay foydalanish</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section">
+            <div class="about-icon">🤝</div>
+            <h2>Hamkor banklar</h2>
+            <p>Biz O'zbekistonning eng yirik va ishonchli banklari bilan hamkorlik qilamiz:</p>
+            <div class="partner-banks">
+                <div class="partner-card">Uzum Bank</div>
+                <div class="partner-card">O'zsanoatqurilishbank</div>
+                <div class="partner-card">AVO bank</div>
+                <div class="partner-card">Agrobank</div>
+                <div class="partner-card">Asakabank</div>
+                <div class="partner-card">O'zbekiston Milliy banki</div>
+                <div class="partner-card">Aloqabank</div>
+                <div class="partner-card">Orient Finans Bank</div>
+            </div>
+        </div>
+
+        <div class="about-section">
+            <div class="about-icon">❓</div>
+            <h2>Tez-tez so'raladigan savollar</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>Omonat ochish uchun minimal summa qancha?</h3>
+                    <p>Har bir bank o'z minimal summasi belgilaydi. Odatda 100,000 so'mdan boshlanadi.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Foiz stavkasi qanday hisoblanadi?</h3>
+                    <p>Foiz stavkasi yillik ko'rsatkichda beriladi va omonat summasi hamda muddatiga qarab hisoblanadi.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Muddatdan oldin pul olsam nima bo'ladi?</h3>
+                    <p>Aksariyat banklarda muddatdan oldin yechib olsangiz, foizlar kamayadi yoki berilmaydi. Shartnomani diqqat bilan o'qing.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Omonatlar himoyalanganni?</h3>
+                    <p>Ha, O'zbekiston Respublikasida barcha omonatlar davlat tomonidan kafolatlanadi.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Platformadan foydalanish pullikmi?</h3>
+                    <p>Yo'q, Omonat Karta platformasi butunlay bepul. Biz faqat ma'lumot taqdim etamiz.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2>Bugun eng yaxshi omonatni toping!</h2>
+            <p>Minglab O'zbekistonlik bizning platformadan foydalanib, eng foydali omonat takliflarini topdilar.</p>
+            <a href="dashboard.html" class="btn-cta">Omonatlarni ko'rish</a>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Murojat uchun</h3>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span>
+                    <div>
+                        <div class="contact-label">Qo'ng'iroq markazi</div>
+                        <a href="tel:+998933328501" class="contact-value">+998 93 332 85 01 </a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📱</span>
+                    <div>
+                        <div class="contact-label">Mobil</div>
+                        <a href="tel:+998901234567" class="contact-value">+998 90 123-45-67</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">✉️</span>
+                    <div>
+                        <div class="contact-label">Email</div>
+                        <a href="Email:bayrambekappleid@gmail.com" class="contact-value">Email@bayrambekappleid</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">🌐</span>
+                    <div>
+                        <div class="contact-label">Telegram</div>
+                        <a href="https://t.me/makhsudovich05" class="contact-value">@makhsudovich05</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-section">
+            <h3>Ish vaqti</h3>
+            <p class="work-hours">Dushanba - Juma: 09:00 - 18:00</p>
+            <p class="work-hours">Shanba - Yakshanba: Dam olish kuni</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Omonat Karta. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

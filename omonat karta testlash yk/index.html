@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirish | Omonat Karta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-container">
+    <div class="login-card">
+        <div class="logo-section">
+            <!-- Updated logo to new version -->
+            <img src="./public/logo.png" alt="Omonat Karta Logo" class="logo">
+            <h1 class="brand-title">Omonat Karta</h1>
+            <p class="brand-subtitle">Eng yaxshi omonat takliflari bir joyda</p>
+        </div>
+
+        <div class="login-form">
+            <h2>Tizimga kirish</h2>
+            
+            <div class="input-group">
+                <label for="login">Login</label>
+                <input type="text" id="login" placeholder="Loginingizni kiriting" required autocomplete="username">
+            </div>
+
+            <div class="input-group">
+                <label for="parol">Parol</label>
+                <input type="password" id="parol" placeholder="Parolingizni kiriting" required autocomplete="current-password">
+            </div>
+
+            <button onclick="login()" class="btn-primary">Kirish</button>
+
+            <div class="divider">
+                <span>yoki</span>
+            </div>
+
+            <p class="register-link">
+                Akkauntingiz yo'qmi? 
+                <a href="royxatdan_otish.html">Ro'yxatdan o'tish</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="features">
+        <div class="feature-item">
+            <div class="feature-icon">📊</div>
+            <h3>Barcha banklar</h3>
+            <p>O'zbekistonning yetakchi banklari takliflari</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">💰</div>
+            <h3>Yuqori foiz</h3>
+            <p>Eng yuqori foiz stavkalari</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">🔒</div>
+            <h3>Xavfsizlik</h3>
+            <p>Ma'lumotlaringiz himoyalangan</p>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const loginInput = document.getElementById('login');
+      const parolInput = document.getElementById('parol');
+      
+      [loginInput, parolInput].forEach(input => {
+        input.addEventListener('keypress', function(e) {
+          if (e.key === 'Enter') {
+            login();
+          }
+        });
+      });
+    });
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ro'yxatdan o'tish | Omonat Karta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-container">
+    <div class="login-card">
+        <div class="logo-section">
+            <!-- Updated logo to new version -->
+            <img src="./public/logo.png" alt="Omonat Karta Logo" class="logo">
+            <h1 class="brand-title">Omonat Karta</h1>
+        </div>
+
+        <div class="login-form">
+            <h2>Ro'yxatdan o'tish</h2>
+            <p class="form-subtitle">Akkaunt yaratish uchun ma'lumotlarni kiriting</p>
+            
+            <div class="input-group">
+                <label for="ism">Ism va familiya *</label>
+                <input type="text" id="ism" placeholder="Ismingizni kiriting" required autocomplete="name">
+            </div>
+
+            <div class="input-group">
+                <label for="telefon">Telefon raqam</label>
+                <input type="tel" id="telefon" placeholder="+998" required autocomplete="tel">
+                <small style="color: #666; font-size: 12px; margin-top: 5px; display: block;">Format: +998 XX XXX XX XX</small>
+            </div>
+
+            <div class="input-group">
+                <label for="login">Login *</label>
+                <input type="text" id="login" placeholder="Login yarating" required autocomplete="username">
+                <small style="color: #666; font-size: 12px; margin-top: 5px; display: block;">Kamida 4 ta belgi</small>
+            </div>
+
+            <div class="input-group">
+                <label for="parol">Parol *</label>
+                <input type="password" id="parol" placeholder="Kuchli parol yarating" required autocomplete="new-password">
+                <small style="color: #666; font-size: 12px; margin-top: 5px; display: block;">Kamida 6 ta belgi, harf va raqam</small>
+            </div>
+
+            <div class="input-group">
+                <label for="parol2">Parolni tasdiqlang *</label>
+                <input type="password" id="parol2" placeholder="Parolni qayta kiriting" required autocomplete="new-password">
+            </div>
+
+            <button type="button" onclick="register()" class="btn-primary">Ro'yxatdan o'tish</button>
+
+            <p class="register-link">
+                Akkauntingiz bormi? 
+                <a href="index.html">Kirish</a>
+            </p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const inputs = ['ism', 'telefon', 'login', 'parol', 'parol2'];
+      inputs.forEach(id => {
+        const input = document.getElementById(id);
+        if (input) {
+          input.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+              register();
+            }
+          });
+        }
+      });
+    });
+</script>
+</body>
+</html>

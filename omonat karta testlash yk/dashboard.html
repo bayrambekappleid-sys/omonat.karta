@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bosh sahifa | Omonat Karta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+<nav class="navbar">
+    <div class="nav-content">
+        <div class="nav-left">
+            <!-- Updated logo to new version -->
+            <img src="./public/logo.png" alt="Omonat Karta Logo" class="nav-logo">
+            <span class="nav-brand">Omonat Karta</span>
+        </div>
+        <div class="nav-right">
+            <a href="dashboard.html" class="nav-link active">Asosiy sahifa</a>
+            <a href="about.html" class="nav-link">Biz haqimizda</a>
+            <span class="user-name" id="userName">Foydalanuvchi</span>
+            <button onclick="logout()" class="btn-logout">Chiqish</button>
+        </div>
+    </div>
+</nav>
+
+<div class="dashboard-container">
+    <div class="welcome-section">
+        <h1>Xush kelibsiz! 👋</h1>
+        <p>Eng yaxshi omonat takliflarini tanlang</p>
+    </div>
+
+    <!-- Centered the action button -->
+    <div class="action-buttons-center">
+        <button onclick="showAddDepositModal()" class="btn-add-deposit">
+            <span class="btn-icon">➕</span>
+            Omonat ochish
+        </button>
+    </div>
+
+    <div class="deposits-section">
+        <div class="section-header">
+            <h2>Takliflar</h2>
+            <p class="section-subtitle">O'mmaboplik pasiylisi sayin</p>
+        </div>
+
+        <div class="deposits-table">
+            <div class="table-header">
+                <div class="th">Omonat nomi, bank</div>
+                <div class="th">Foiz stavkasi</div>
+                <div class="th">Muddat</div>
+                <div class="th">Minimal mablag'</div>
+                <div class="th"></div>
+            </div>
+
+            <!-- Added all banks from the screenshot -->
+            <div class="table-row">
+                <div class="bank-info">
+                    <div class="bank-logo" style="background: linear-gradient(135deg, #8B5CF6, #6366F1);">
+                        <svg viewBox="0 0 24 24" fill="white" width="32" height="32">
+                            <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z"/>
+                        </svg>
+                    </div>
+                    <div class="bank-details">
+                        <div class="bank-name">Uzum Bank</div>
+                        <div class="bank-desc">Moslashuvchan omonat: kunlik foizlar</div>
+                        <div class="bank-status">🌐 Onlayn</div>
+                    </div>
+                </div>
+                <div class="td">
+                    <span class="rate-highlight">24 %</span>
+                </div>
+                <div class="td">1.5 yil</div>
+                <div class="td">500 000 so'mdan</div>
+                <div class="td">
+                    <button onclick="showBankDetails('uzum')" class="btn-details">Batafsil ℹ️</button>
+                </div>
+            </div>
+
+            <div class="table-row">
+                <div class="bank-info">
+                    <div class="bank-logo" style="background: linear-gradient(135deg, #3B82F6, #1D4ED8);">
+                        <svg viewBox="0 0 24 24" fill="white" width="32" height="32">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                    </div>
+                    <div class="bank-details">
+                        <div class="bank-name">O'zsanoatqurilishbank</div>
+                        <div class="bank-desc">Konstruktor</div>
+                        <div class="bank-status">🌐 Onlayn</div>
+                    </div>
+                </div>
+                <div class="td">
+                    <span class="rate-highlight">20dan - 21 % gacha</span>
+                </div>
+                <div class="td">2 yil</div>
+                <div class="td">1 000 000 so'mdan</div>
+                <div class="td">
+                    <button onclick="showBankDetails('sqb')" class="btn-details">Batafsil ℹ️</button>
+                </div>
+            </div>
+
+            <div class="table-row">
+                <div class="bank-info">
+                    <div class="bank-logo" style="background: linear-gradient(135deg, #FACC15, #EAB308);">
+                        <svg viewBox="0 0 24 24" fill="white" width="32" height="32">
+                            <path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/>
+                        </svg>
+                    </div>
+                    <div class="bank-details">
+                        <div class="bank-name">AVO bank</div>
+                        <div class="bank-desc">AVO omonati</div>
+                        <div class="bank-status">🌐 Onlayn</div>
+                    </div>
+                </div>
+                <div class="td">
+                    <span class="rate-highlight">22.52dan - 25 % gacha</span>
+                </div>
+                <div class="td">6 oy</div>
+                <div class="td">100 000 so'mdan</div>
+                <div class="td">
+                    <button onclick="showBankDetails('avo')" class="btn-details">Batafsil ℹ️</button>
+                </div>
+            </div>
+
+            <!-- Added Agrobank -->
+            <div class="table-row">
+                <div class="bank-info">
+                    <div class="bank-logo" style="background: linear-gradient(135deg, #10b981, #059669);">
+                        <svg viewBox="0 0 24 24" fill="white" width="32" height="32">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                        </svg>
+                    </div>
+                    <div class="bank-details">
+                        <div class="bank-name">Agrobank</div>
+                        <div class="bank-desc">Progress</div>
+                        <div class="bank-status">🏛️ Bank</div>
+                    </div>
+                </div>
+                <div class="td">
+                    <span class="rate-highlight">21 % dan</span>
+                </div>
+                <div class="td">1 yil 1 oy</div>
+                <div class="td">500 000 so'mdan</div>
+                <div class="td">
+                    <button onclick="showBankDetails('agrobank')" class="btn-details">Batafsil ℹ️</button>
+                </div>
+            </div>
+
+            <!-- Added Asakabank -->
+            <div class="table-row">
+                <div class="bank-info">
+                    <div class="bank-logo" style="background: linear-gradient(135deg, #ef4444, #dc2626);">
+                        <svg viewBox="0 0 24 24" fill="white" width="32" height="32">
+                            <path d="M19 3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.11 0 2-.9 2-2V5c0-1.1-.89-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/>
+                        </svg>
+                    </div>
+                    <div class="bank-details">
+                        <div class="bank-name">Asakabank</div>
+                        <div class="bank-desc">Maksimal foyda</div>
+                        <div class="bank-status">🌐 Onlayn</div>
+                    </div>
+                </div>
+                <div class="td">
+                    <span class="rate-highlight">14dan - 21 % gacha</span>
+                </div>
+                <div class="td">1 oy - 2 yil</div>
+                <div class="td">100 000 so'mdan</div>
+                <div class="td">
+                    <button onclick="showBankDetails('asakabank')" class="btn-details">Batafsil ℹ️</button>
+                </div>
+            </div>
+
+            <!-- Added O'zbekiston Milliy banki -->
+            <div class="table-row">
+                <div class="bank-info">
+                    <div class="bank-logo" style="background: linear-gradient(135deg, #c2935e, #a87841);">
+                        <svg viewBox="0 0 24 24" fill="white" width="32" height="32">
+                            <path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/>
+                        </svg>
+                    </div>
+                    <div class="bank-details">
+                        <div class="bank-name">O'zbekiston Milliy banki</div>
+                        <div class="bank-desc">Hamma uchun</div>
+                        <div class="bank-status">🏛️ Bank 🌐 Onlayn</div>
+                    </div>
+                </div>
+                <div class="td">
+                    <span class="rate-highlight">12dan - 21 % gacha</span>
+                </div>
+                <div class="td">1 oy - 1.5 yil</div>
+                <div class="td">100 000 so'mdan</div>
+                <div class="td">
+                    <button onclick="showBankDetails('nbu')" class="btn-details">Batafsil ℹ️</button>
+                </div>
+            </div>
+
+            <!-- Added Aloqabank -->
+            <div class="table-row">
+                <div class="bank-info">
+                    <div class="bank-logo" style="background: linear-gradient(135deg, #6366f1, #4f46e5);">
+                        <svg viewBox="0 0 24 24" fill="white" width="32" height="32">
+                            <path d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/>
+                        </svg>
+                    </div>
+                    <div class="bank-details">
+                        <div class="bank-name">Aloqabank</div>
+                        <div class="bank-desc">Joziba plyus</div>
+                        <div class="bank-status">🌐 Onlayn</div>
+                    </div>
+                </div>
+                <div class="td">
+                    <span class="rate-highlight">18dan - 19 % gacha</span>
+                </div>
+                <div class="td">3 oy - 6 oy</div>
+                <div class="td">1 000 000 so'mdan</div>
+                <div class="td">
+                    <button onclick="showBankDetails('aloqabank')" class="btn-details">Batafsil ℹ️</button>
+                </div>
+            </div>
+
+            <!-- Added Orient Finans Bank -->
+            <div class="table-row">
+                <div class="bank-info">
+                    <div class="bank-logo" style="background: linear-gradient(135deg, #0ea5e9, #0284c7);">
+                        <svg viewBox="0 0 24 24" fill="white" width="32" height="32">
+                            <path d="M12 2L1 21h22L12 2zm0 3.99L19.53 19H4.47L12 5.99zM11 16h2v2h-2zm0-6h2v4h-2z"/>
+                        </svg>
+                    </div>
+                    <div class="bank-details">
+                        <div class="bank-name">Orient Finans Bank</div>
+                        <div class="bank-desc">OFB Light</div>
+                        <div class="bank-status">🏛️ Bank 🌐 Onlayn</div>
+                    </div>
+                </div>
+                <div class="td">
+                    <span class="rate-highlight">10 %</span>
+                </div>
+                <div class="td">1 oy</div>
+                <div class="td">1 000 000 so'mdan</div>
+                <div class="td">
+                    <button onclick="showBankDetails('ofb')" class="btn-details">Batafsil ℹ️</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="my-deposits-section">
+        <h2>Mening omonatlarim</h2>
+        <div id="myDeposits" class="my-deposits-list">
+            <div class="empty-state">
+                <div class="empty-icon">📊</div>
+                <p>Sizda hali omonat yo'q</p>
+                <button onclick="showAddDepositModal()" class="btn-secondary">Omonat ochish</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Added footer with contact information -->
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Murojat uchun</h3>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span>
+                    <div>
+                        <div class="contact-label">Qo'ng'iroq markazi</div>
+                        <a href="tel:+998933328501" class="contact-value">+998 93 332-85-01</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📱</span>
+                    <div>
+                        <div class="contact-label">Mobil</div>
+                        <a href="tel:+998901234567" class="contact-value">+998 90 123-45-67</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">✉️</span>
+                    <div>
+                        <div class="contact-label">Email</div>
+                        <a href="Email:bayrambekaplleid@gmail.com" class="contact-value">Email@bayrambekaplleid</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">🌐</span>
+                    <div>
+                        <div class="contact-label">Telegram</div>
+                        <a href="https://t.me/makhsudovich05" class="contact-value">@makhsudovich05</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-section">
+            <h3>Ish vaqti</h3>
+            <p class="work-hours">Dushanba - Juma: 09:00 - 18:00</p>
+            <p class="work-hours">Shanba - Yakshanba: Dam olish kuni</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Omonat Karta. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Modal for adding deposit -->
+<div id="addDepositModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2>Omonat ochish</h2>
+            <button onclick="closeAddDepositModal()" class="close-btn">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="input-group">
+                <label for="bankSelect">Bankni tanlang</label>
+                <select id="bankSelect" class="form-select">
+                    <option value="">Tanlang...</option>
+                    <option value="uzum">Uzum Bank - 24%</option>
+                    <option value="sqb">O'zsanoatqurilishbank - 20-21%</option>
+                    <option value="avo">AVO bank - 22.52-25%</option>
+                    <option value="agrobank">Agrobank - 21%</option>
+                    <option value="asakabank">Asakabank - 14-21%</option>
+                    <option value="nbu">O'zbekiston Milliy banki - 12-21%</option>
+                    <option value="aloqabank">Aloqabank - 18-19%</option>
+                    <option value="ofb">Orient Finans Bank - 10%</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="depositAmount">Omonat summasi (so'm)</label>
+                <input type="number" id="depositAmount" placeholder="Masalan: 1000000" class="form-input">
+            </div>
+
+            <div class="input-group">
+                <label for="depositTerm">Muddat</label>
+                <select id="depositTerm" class="form-select">
+                    <option value="">Tanlang...</option>
+                    <option value="1">1 oy</option>
+                    <option value="3">3 oy</option>
+                    <option value="6">6 oy</option>
+                    <option value="12">1 yil</option>
+                    <option value="13">1 yil 1 oy</option>
+                    <option value="18">1.5 yil</option>
+                    <option value="24">2 yil</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="cardNumber">Karta raqami</label>
+                <input type="text" id="cardNumber" placeholder="8600 **** **** ****" class="form-input" maxlength="19">
+            </div>
+        </div>
+        <div class="modal-footer">
+            <button onclick="closeAddDepositModal()" class="btn-secondary">Bekor qilish</button>
+            <button onclick="addDeposit()" class="btn-primary">Tasdiqlash</button>
+        </div>
+    </div>
+</div>
+
+<!-- Added Bank Details Modal -->
+<div id="bankDetailsModal" class="modal">
+    <div class="modal-content modal-large">
+        <div class="modal-header">
+            <h2 id="bankDetailsTitle">Bank haqida ma'lumot</h2>
+            <button onclick="closeBankDetails()" class="close-btn">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div id="bankDetailsContent"></div>
+        </div>
+        <div class="modal-footer">
+            <button onclick="closeBankDetails()" class="btn-primary">Yopish</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
